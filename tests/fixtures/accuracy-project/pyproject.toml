@@ -1,0 +1,9 @@
+[project]
+name = "scanner-accuracy-fixture"
+version = "0.1.0"
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+good-command = "localpkg.cli:main"
+bad-command = "localpkg.missing_cli:main"
+bad-symbol-command = "localpkg.cli:not_a_command"
